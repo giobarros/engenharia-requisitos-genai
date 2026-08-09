@@ -2,7 +2,7 @@
 
 Repositório desenvolvido para a atividade de análise e especificação de requisitos com apoio de Inteligência Artificial Generativa.
 
-O projeto parte do documento de elicitação do Sistema de Gestão de Eventos da Eventus, que apresenta necessidades de participantes, organizadores, equipe financeira e palestrantes, além de diversas questões ainda não definidas.
+O projeto parte do documento de elicitação do Sistema de Gestão de Eventos, que apresenta necessidades de participantes, organizadores, equipe financeira e palestrantes, além de diversas questões ainda não definidas.
 
 ## Estrutura do repositório
 
