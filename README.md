@@ -1,4 +1,4 @@
-# Sistema de Gestão de Eventos (Eventus) — Engenharia de Requisitos
+# Sistema de Gestão de Eventos
 
 Repositório desenvolvido para a atividade de análise e especificação de requisitos com apoio de Inteligência Artificial Generativa.
 
